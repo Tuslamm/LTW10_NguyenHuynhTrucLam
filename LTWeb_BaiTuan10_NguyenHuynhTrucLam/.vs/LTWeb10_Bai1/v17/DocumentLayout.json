@@ -1,0 +1,291 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|c:\\users\\nguye\\desktop\\ltweb10_bai1\\ltweb10_bai1\\ltweb10_bai1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\ltweb10_bai1\\controllers\\dathangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\controllers\\dathangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\ltweb10_bai1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\ltweb10_bai1\\controllers\\sanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\controllers\\sanphamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\ltweb10_bai1\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|c:\\users\\nguye\\desktop\\ltweb10_bai1\\ltweb10_bai1\\ltweb10_bai1\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\models\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|c:\\users\\nguye\\desktop\\ltweb10_bai1\\ltweb10_bai1\\ltweb10_bai1\\models\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\models\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|c:\\users\\nguye\\desktop\\ltweb10_bai1\\ltweb10_bai1\\ltweb10_bai1\\models\\model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\models\\model1.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\ltweb10_bai1\\views\\dathang\\xemgiohang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\views\\dathang\\xemgiohang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\ltweb10_bai1\\views\\dathang\\dathang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\views\\dathang\\dathang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\ltweb10_bai1\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\ltweb10_bai1\\views\\home\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\views\\home\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\ltweb10_bai1\\views\\home\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\views\\home\\dangky.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\ltweb10_bai1\\views\\dathang\\thongbao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\views\\dathang\\thongbao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\ltweb10_bai1\\views\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\views\\sanphams\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\ltweb10_bai1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92DE2BFC-BD53-459D-A227-88F141D40484}|LTWeb10_Bai1\\LTWeb10_Bai1.csproj|solutionrelative:ltweb10_bai1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "LTWeb10_Bai1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T03:15:45.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatHangController.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Controllers\\DatHangController.cs",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Controllers\\DatHangController.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Controllers\\DatHangController.cs",
+              "RelativeToolTip": "LTWeb10_Bai1\\Controllers\\DatHangController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T04:15:40.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SanPhamsController.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Controllers\\SanPhamsController.cs",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Controllers\\SanPhamsController.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Controllers\\SanPhamsController.cs",
+              "RelativeToolTip": "LTWeb10_Bai1\\Controllers\\SanPhamsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T04:22:53.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Models\\CartItem.cs",
+              "RelativeToolTip": "LTWeb10_Bai1\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T03:58:38.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Models\\Model1.edmx",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Models\\Model1.edmx",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Models\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "LTWeb10_Bai1\\Models\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-09T07:15:21.003Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "LTWeb10_Bai1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAAIMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T03:15:03.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Model1.Context.tt",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Models\\Model1.Context.tt",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Models\\Model1.Context.tt",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Models\\Model1.Context.tt",
+              "RelativeToolTip": "LTWeb10_Bai1\\Models\\Model1.Context.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-09T07:16:49.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Model1.Context.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Models\\Model1.Context.cs",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Models\\Model1.Context.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Models\\Model1.Context.cs",
+              "RelativeToolTip": "LTWeb10_Bai1\\Models\\Model1.Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T07:16:51.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DatHang.cshtml",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\DatHang\\DatHang.cshtml",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Views\\DatHang\\DatHang.cshtml",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\DatHang\\DatHang.cshtml",
+              "RelativeToolTip": "LTWeb10_Bai1\\Views\\DatHang\\DatHang.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwC4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T05:39:32.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "XemGioHang.cshtml",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\DatHang\\XemGioHang.cshtml",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Views\\DatHang\\XemGioHang.cshtml",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\DatHang\\XemGioHang.cshtml",
+              "RelativeToolTip": "LTWeb10_Bai1\\Views\\DatHang\\XemGioHang.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T04:18:56.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DangNhap.cshtml",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\Home\\DangNhap.cshtml",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Views\\Home\\DangNhap.cshtml",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\Home\\DangNhap.cshtml",
+              "RelativeToolTip": "LTWeb10_Bai1\\Views\\Home\\DangNhap.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T03:33:03.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ThongBao.cshtml",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\DatHang\\ThongBao.cshtml",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Views\\DatHang\\ThongBao.cshtml",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\DatHang\\ThongBao.cshtml",
+              "RelativeToolTip": "LTWeb10_Bai1\\Views\\DatHang\\ThongBao.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T05:38:58.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\SanPhams\\Details.cshtml",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Views\\SanPhams\\Details.cshtml",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\SanPhams\\Details.cshtml",
+              "RelativeToolTip": "LTWeb10_Bai1\\Views\\SanPhams\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T05:01:37.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GioHang.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Models\\GioHang.cs",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Models\\GioHang.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Models\\GioHang.cs",
+              "RelativeToolTip": "LTWeb10_Bai1\\Models\\GioHang.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T04:06:38.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "LTWeb10_Bai1\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T03:47:35.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DangKy.cshtml",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\Home\\DangKy.cshtml",
+              "RelativeDocumentMoniker": "LTWeb10_Bai1\\Views\\Home\\DangKy.cshtml",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\LTWeb10_Bai1\\LTWeb10_Bai1\\LTWeb10_Bai1\\Views\\Home\\DangKy.cshtml",
+              "RelativeToolTip": "LTWeb10_Bai1\\Views\\Home\\DangKy.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T03:34:33.724Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

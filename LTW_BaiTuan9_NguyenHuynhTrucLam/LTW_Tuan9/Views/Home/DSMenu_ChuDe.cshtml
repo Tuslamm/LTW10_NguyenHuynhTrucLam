@@ -1,0 +1,15 @@
+﻿
+@model List<LTW_Tuan9.Models.ChuDe>
+@{
+    Layout = null;
+}
+<ul class="nav flex-column">
+    @foreach (var cd in @Model)
+    {
+        <li class="nav-item border">
+            @Html.ActionLink(cd.TenChuDe, "HTSachTheoChuDe", "Home", new { id = cd.MaChuDe }, new { @class = "nav-link" })
+        </li>
+    }
+
+</ul>
+
